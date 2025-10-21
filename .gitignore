@@ -1,0 +1,33 @@
+# Flutter project files
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Runner/GeneratedPluginRegistrant.*
+
+# Android files
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+
+# Build outputs
+**/build/
+
+# Dependencies
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+.dart_tool/
+.pub-cache/
+.pub/
+pubspec.lock
